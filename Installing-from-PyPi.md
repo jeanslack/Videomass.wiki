@@ -28,3 +28,13 @@ If you are a user who has multiple versions of Python and wxPython installed, it
 If you want to try Videomass for another version of Python, remember to uninstall Videomass if previously installed with the corresponding Pip tool. Then proceed to install the new Videomass copy.
 
 Otherwise, if you need to start Videomass for multiple versions of Python, consider using the downloadable sources directly from this site. 
+
+### How to install wxPython
+
+[wxPython Downloads](https://wxpython.org/pages/downloads/)   
+[Installing wxPython-Phoenix using pip](https://wiki.wxpython.org/How%20to%20install%20wxPython)
+
+On Windows with wxPython 4 installation you should probably also install **vc_redist.x64.exe** or **vc_redist.x86.exe** (Visual Studio) compatible with your architecture, downloadable from [Microsoft's website](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Otherwise the wxPython module on Windows 
+may not be loaded.
+   
+**Note** that this problem may have been resolved with recent versions of wxPython4.
