@@ -1,4 +1,4 @@
-Videomass is hosted on [Python Package Index (PyPi)](https://pypi.org) and has the wheels for all Operative Systems that support Python and wxPython. This means that you can quickly and easily installing the binary with the Pip tool. Unfortunately I have not yet found a pythonic and cross-platform way to automate a dependency like wxPython. So, wxPython should be installed manually. 
+Videomass is hosted on [Python Package Index (PyPi)](https://pypi.org) and has the wheels for all Operative Systems that support Python and wxPython. This means that you can quickly and easily installing the binary with the Pip tool independently of the used operating system. Unfortunately I have not yet found a pythonic and cross-platform way to automate a dependency like wxPython. So, wxPython should be installed manually. 
 
 ### Essentials dependencies: 
 
