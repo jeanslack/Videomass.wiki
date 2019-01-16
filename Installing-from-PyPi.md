@@ -13,6 +13,12 @@ From version 1.4.1 Videomass work with both the Python2 and Python3 via a differ
 
 Videomass run even without FFmpeg installed, but it would be completely useless, of course.  
 
+### The Pip tool
+
+Check to see if the Pip tool is implemented with Python   
+
+<https://www.makeuseof.com/tag/install-pip-for-python/>.
+
 ### Install
 
 `pip install -U videomass` 
