@@ -1,3 +1,5 @@
+## Installing required dependencies   
+-----------------
 Usually on the latest Gnu/Linux releases Python3 is also installed next to Python2.
 So let's proceed with installing wxPython-Phoenix using pip3 command as explained 
 in this guide <https://wiki.wxpython.org/How%20to%20install%20wxPython>   
@@ -6,13 +8,13 @@ Or install wxPython-Classic by your packager manager on your Linux ditribution.
 
 Finally, let's to install FFmpeg also.
 
+## Build a Redistributable Packages    
+-----------------
 If you want make a .deb binary package installable in your debian system, 
 you need install those following tools first:
-
 ```
 ~# apt-get update && apt-get install python-all python-stdeb fakeroot
 ```
-
 This will installs all the need dependencies, including python-setuptools. 
 Then, go into Videomass unzipped folder with your user (not root)   
 
