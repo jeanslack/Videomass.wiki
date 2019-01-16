@@ -1,4 +1,5 @@
-## MacOs
+## Installing required dependencies   
+-----------------
 On MaOS, Python3 is not installed by default. The most convenient way to get Python3 is to use the [homebrew](https://brew.sh/) tool. However, homebrew uses the "Command Line Tools" installed on your machine. By default, OS X does not ship with this tool, and you need to manually install it. One way to install it is to install Xcode, and it will install these commands as well. But, Xcode is heavy (in filesize), and unless you are a developer, you won’t have any need for it. Well, you can do it by just installing the command line tools only:
 ```
 xcode-select --install  
@@ -55,3 +56,56 @@ Also, If you want to get separately the ffmpeg, ffprobe and ffplay installers st
 <http://www.evermeet.cx/ffplay/>
 
 Note, however, that they may have limitations for reasons related to distribution (such as lack of AAC support)
+
+## Build a Redistributable Package    
+-----------------
+
+### On Python2
+To build a Videomass.app I suggest you create a virtual environment, also to avoid some errors that I found when compiling the app without a virtual environment. Exhaustive guides to doing this are as follows:   
+<https://docs.python-guide.org/dev/virtualenvs/>     
+<https://wiki.wxpython.org/wxPythonVirtualenvOnMac>      
+<https://www.metachris.com/2015/11/create-standalone-mac-os-x-applications-with-python-and-py2app/>   
+
+Note that inside Videomass sources already exists a setup.py with certain parameters for your MacOS, then make a virtual env inside Videomass sources, activate it and run setup.py:   
+```
+~$ python setup.py py2app
+``` 
+This will create a self contained applet in the ./dist/ directory   
+
+**More details and resources:**   
+
+<https://setuptools.readthedocs.io/en/latest/setuptools.html#declaring-dependencies> 
+
+-Usage for get help:   
+
+`python setup.py py2app --help`   
+
+-Usage for development and debug:   
+
+`python setup.py py2app -A`   
+
+and then debug with terminal:   
+
+`./dist/Videomass.app/Contents/MacOS/videomass`   
+
+-Usage for building a redistributable version standalone:   
+
+`python setup.py py2app`          
+
+On Mac OSX, I installed wxpPthon with Homebrew using:   
+
+`brew install wxpython`   
+    
+...and I change into virtualenv site-packages directory:   
+
+`cd /venv/lib/python2.7/site-packages`   
+
+then link the wx.pth   
+    
+```
+ln -s /usr/local/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/wx.pth wx.pth
+```
+```     
+ln -s /usr/local/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/wx-3.0-osx_cocoa wx-3.0-osx_cocoa
+```
+
