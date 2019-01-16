@@ -1,9 +1,11 @@
 ### Essentials dependencies: 
-[Python2](https://www.python.org) with [wxPython-Classic](https://wxpython.org)   
-or if you prefer  
-[Python3](https://www.python.org) with [wxPython-Phoenix](https://wxpython.org)
 
-Videomass can work with both the Python versions via a different code adaptation
+- Python  
+- wxPython
+
+Videomass can work with both the Python2 and Python3 via a different code adaptation.
 
 ### Optionals dependencies:
-[FFmpeg](https://www.ffmpeg.org)   
+- FFmpeg >= 3.1.5 (with ffprobe and ffplay supporting)   
+
+Videomass run even without FFmpeg installed, but it would be completely useless, of course.  
