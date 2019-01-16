@@ -10,7 +10,7 @@ expandability in the management and control of the profiles sorted in a list
 of predefined presets, in order to facilitate their use with the potential 
 of FFmpeg.
 
-It was written in Python2 and Python3 with the wxPython-Classic and wxPython-Phoenix.
+It was written in Python2 and Python3 with the wxPython-Classic and wxPython-Phoenix toolkits.
 
 Videomass is [Free Software](http://www.gnu.org/philosophy/free-sw.html), all code is 
 licensed under the GNU General Public License, version 3.
