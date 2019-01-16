@@ -30,7 +30,7 @@ $ brew install wxpython
 
 There are different ways to get FFmpeg, we consider only two here.   
  
-- By homebrew (the simply and secure way)   
+- By homebrew (the simply and secure way):   
 
 Before installing FFmpeg you could take a look at this interesting explanation of its homebrew compilation options:   
 <https://gist.github.com/clayton/6196167>   
