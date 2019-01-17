@@ -1,14 +1,16 @@
 ## Installing required dependencies   
 -----------------
 Usually on the latest Gnu/Linux releases Python3 is also installed next to Python2.
-So let's proceed with installing wxPython-Phoenix using pip3 command as explained 
-in this guide <https://wiki.wxpython.org/How%20to%20install%20wxPython>   
+So now we can choose to install wxPython-Phoenix using the pip3 command as explained in this guide:    
 
-Or install wxPython-Classic by your packager manager on your Linux ditribution.
+<https://wiki.wxpython.org/How%20to%20install%20wxPython>   
 
-Finally, let's to install FFmpeg also.
+Or if installing wxPython-Classic by your packager manager of the your Linux ditribution.   
+Or you could install both toolkits
 
-## Build a Redistributable Packages    
+And than, let's to install FFmpeg also.
+
+## Build a Redistributable Packages on Debian   
 -----------------
 If you want make a .deb binary package installable in your debian system, 
 you need install those following tools first:
@@ -41,26 +43,3 @@ the new _deb_dist_ directory, installable with
 
 <https://pypi.python.org/pypi/stdeb>   
 <http://shallowsky.com/blog/programming/python-debian-packages-w-stdeb.html>   
-
-
-## Build distribution for Windows, MacOsX, Linux, Unix
-
-First install the following tools:   
-
-- **pip** or **python-pip**, The PyPA recommended tool for installing Python packages   
-
-- **wheel** or **python-wheel**, The wheel project provides a "bdist_wheel" 
-command for setuptools. The files wheel can be installed with "pip".   
-
-```
-python setup.py sdist bdist_wheel
-```
-
-In the dist folder you find a source distribution (videomass-x.x.x.tar.gz) and
-a build distribution (videomass-x.x.x-py2-none-any.whl). You can install the 
-build distribution with **pip** command:   
-
-```
-cd dist
-pip install videomass-x.x.x-py2-none-any.whl
-```
