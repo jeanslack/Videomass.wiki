@@ -1,6 +1,6 @@
 ## Installing required dependencies   
 -----------------
-On MaOS, Python3 is not installed by default. The most convenient way to get Python3 is to use the [homebrew](https://brew.sh/) tool. However, homebrew uses the "Command Line Tools" installed on your machine. By default, OS X does not ship with this tool, and you need to manually install it. One way to install it is to install Xcode, and it will install these commands as well. But, Xcode is heavy (in filesize), and unless you are a developer, you won’t have any need for it. Well, you can do it by just installing the command line tools only:
+The most convenient way to get wxPython-Classic is to use the [homebrew](https://brew.sh/) tool. However, homebrew uses the "Command Line Tools" installed on your machine. By default, OS X does not ship with this tool, and you need to manually install it. One way to install it is to install Xcode, and it will install these commands as well. But, Xcode is heavy (in filesize), and unless you are a developer, you won’t have any need for it. Well, you can do it by just installing the command line tools only:
 ```
 xcode-select --install  
 ```
@@ -8,16 +8,6 @@ When this is finished, you can install homebrew!
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-### wxPython-Phoenix installation
-
-Proceed to install wxPython4.x (Phoenix) with pip3 command tool.
-```
-$ pip3 install -U wxPython
-```
-And finally install FFmpeg. There are different ways to get FFmpeg, we consider only two here.   
-
-- By homebrew (the simply and secure way)
-
 ### wxPython-Classic installation
 
 wxPython-Classic is not available from Python Packagin Index (Pypi) and it will most probably be 
