@@ -23,10 +23,11 @@ command for setuptools. The files wheel can be installed with "pip2".
 command for setuptools. The files wheel can be installed with "pip3".   
 
 ### building packages
+
 - Download the [Videomass](https://github.com/jeanslack/Videomass) 
 TAR or ZIP sources and extract the archive.   
 
-- With a terminal window positioned inside to decompressed folder.
+- With a terminal window positioned inside to uncompress folder.
 
 - To get a distribution package compatible with Python2, type:
 
@@ -43,13 +44,3 @@ In the /dist folder you find a source distribution and two build distributions:
 **videomass-x.x.x-py2-none-any.whl**      
 **Videomass-x.x.x-py3-none-any.whl**   
    
-Now, you can install the build distribution with **pip2** command:   
-```
-cd dist
-pip2 install videomass-x.x.x-py2-none-any.whl
-```
-Or install build distribution with **pip3** command:    
-```
-cd dist
-pip3 install Videomass-x.x.x-py3-none-any.whl
-```
