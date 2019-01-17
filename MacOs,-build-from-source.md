@@ -1,6 +1,6 @@
 ## Installing required dependencies   
 -----------------
-The most convenient way to get wxPython-Classic is to use the [homebrew](https://brew.sh/) tool. However, homebrew uses the "Command Line Tools" installed on your machine. By default, OS X does not ship with this tool, and you need to manually install it. One way to install it is to install Xcode, and it will install these commands as well. But, Xcode is heavy (in filesize), and unless you are a developer, you won’t have any need for it. Well, you can do it by just installing the command line tools only:
+One of the tools to easily install everything that is missing on MacOS is [homebrew](https://brew.sh/) tool. However, homebrew uses the "Command Line Tools" installed on your machine. By default, OS X does not ship with this tool, and you need to manually install it. One way to install it is to install Xcode, and it will install these commands as well. But, Xcode is heavy (in filesize), and unless you are a developer, you won’t have any need for it. Well, you can do it by just installing the command line tools only:
 ```
 xcode-select --install  
 ```
@@ -98,4 +98,3 @@ ln -s /usr/local/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-pac
 ```     
 ln -s /usr/local/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/wx-3.0-osx_cocoa wx-3.0-osx_cocoa
 ```
-
