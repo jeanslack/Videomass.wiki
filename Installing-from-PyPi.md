@@ -29,9 +29,7 @@ Check to see if the Pip tool is implemented with Python
 
 ### Recommendations
 
-If you are a user who has multiple versions of Python and wxPython installed, it is strongly discouraged to run multiple Videomass installation requests to support multiple versions of Python with the Pip tool (i.e. pip2 and pip3) at the same time.
-
-If you want to try Videomass for another version of Python, remember to uninstall Videomass if previously installed with the corresponding Pip tool. Then proceed to install the new Videomass copy.
+If you are a user who has multiple versions of Python and wxPython installed, it is strongly discouraged to install both distributions simultaneously. If you want to try Videomass for another version of Python, remember that you can install one at a time but only after uninstalling the previous one.
 
 Otherwise, if you need to start Videomass for multiple versions of Python, consider using the downloadable sources directly from this site. 
 
