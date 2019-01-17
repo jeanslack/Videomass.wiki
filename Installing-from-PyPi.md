@@ -37,6 +37,7 @@ Check to see if the Pip tool is implemented with Python
 
 `pip uninstall videomass`
 
+-----------------
 ### Recommendations
 
 If you are a user who has multiple versions of Python and wxPython installed, it is strongly discouraged to install both distributions simultaneously. If you want to try Videomass for another version of Python, remember that you can install one at a time but only after uninstalling the previous one.
