@@ -22,6 +22,7 @@ command for setuptools. The files wheel can be installed with "pip2".
 - **wheel** or **python-wheel**, The wheel project provides a "bdist_wheel" 
 command for setuptools. The files wheel can be installed with "pip3".   
 
+### building packages
 - Download the [Videomass](https://github.com/jeanslack/Videomass) 
 TAR or ZIP sources and extract the archive.   
 
@@ -32,24 +33,22 @@ TAR or ZIP sources and extract the archive.
 ```
 python2 setup.py sdist bdist_wheel
 ```
+- To get a build distribution compatible with Python3, type:   
+```
+python3 setup.py bdist_wheel
+```
+In the /dist folder you find a source distribution and two build distributions:   
 
-In the dist folder you find a source distribution (videomass-x.x.x.tar.gz) and
-a build distribution (videomass-x.x.x-py2-none-any.whl). You can install the 
-build distribution with **pip** command:   
+**videomass-x.x.x.tar.gz**      
+**videomass-x.x.x-py2-none-any.whl**      
+**Videomass-x.x.x-py3-none-any.whl**   
+   
+Now, you can install the build distribution with **pip2** command:   
 ```
 cd dist
 pip2 install videomass-x.x.x-py2-none-any.whl
 ```
-
-- To get a distribution package compatible with Python3, type:   
-```
-python3 setup.py sdist bdist_wheel
-```
-
-In the dist folder you find a source distribution (Videomass-x.x.x.tar.gz) and
-a build distribution (Videomass-x.x.x-py3-none-any.whl). You can install the 
-build distribution with **pip3** command:   
-
+Or install build distribution with **pip3** command:    
 ```
 cd dist
 pip3 install Videomass-x.x.x-py3-none-any.whl
