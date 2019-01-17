@@ -45,7 +45,7 @@ In the /dist folder you find a source distribution and two build distributions:
 **videomass-x.x.x-py3-none-any.whl**
 
 -----------------
-### Recomandations
+### Recommendations
 
 It is strongly discouraged to install both distributions simultaneously. If you want 
 to try Videomass for another version of Python, remember that you can install one at 
