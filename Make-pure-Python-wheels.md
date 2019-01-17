@@ -1,9 +1,12 @@
 ## Build distribution for Windows, MacOsX, Linux, Unix
 -----------------
-The following explanation is only for making a source distribution and a build 
-distribution for [Python Package Index (PyPi)](https://pypi.org). The latter will 
-have the extension .whl, which is the packaging standard for PyPi, and will be installed 
-with the pip tool.
+The following explanation regards how to making a Videomass [pure Python wheels](https://packaging.python.org/guides/distributing-packages-using-setuptools/#pure-python-wheels) 
+(source distribution and a build distribution) for [Python Package Index (PyPi)](https://pypi.org) 
+to support both Python 2 and 3.
+
+What we are going to get is a binary (build distribution) compatible with Python2 and one compatible 
+with Python3, and also a source package useful for any re-compilation. Both binaries will have the 
+extension .whl, which is the packaging standard for PyPi, and can also be installed with the pip tool.
 
 Let's make sure you have the following tools for Python2:  
 
@@ -51,4 +54,3 @@ build distribution with **pip3** command:
 cd dist
 pip3 install Videomass-x.x.x-py3-none-any.whl
 ```
-
