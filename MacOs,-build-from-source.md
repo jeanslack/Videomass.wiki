@@ -49,8 +49,6 @@ Note, however, that they may have limitations for reasons related to distributio
 
 ## Build a Redistributable Package    
 -----------------
-
-### On Python2
 To build a Videomass.app I suggest you create a virtual environment, also to avoid some errors that I found when compiling the app without a virtual environment. Exhaustive guides to doing this are as follows:   
 <https://docs.python-guide.org/dev/virtualenvs/>     
 <https://wiki.wxpython.org/wxPythonVirtualenvOnMac>      
