@@ -44,6 +44,7 @@ In the /dist folder you find a source distribution and two build distributions:
 **videomass-x.x.x-py2-none-any.whl**      
 **videomass-x.x.x-py3-none-any.whl**
 
+-----------------
 ### Recomandations
 
 It is strongly discouraged to install both distributions simultaneously. If you want 
