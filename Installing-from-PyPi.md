@@ -49,12 +49,14 @@ Or uninstall it
 
 If you have installed Videomass with the Pip tool but wxPython has not been installed automatically it means that: 
 
-- You are using Linux. You can try searching for it using your package manager, or you can see if a [binary wheel files (pre-compiled)](https://wxpython.org/pages/downloads/) is available for your Linux distribution to install with the Pip tool. Read also the [wiki](https://wiki.wxpython.org/How%20to%20install%20wxPython) page of the wxPython.
+- You are using Linux. You can try searching for it using your package manager using the following search terms: `python-wxgtk` for old wxPython Classic and/or `python3-wxgtk` for new wxPython Phoenix.   
+Otherwise you can see if a [binary wheel files (pre-compiled)](https://wxpython.org/pages/downloads/) is available for your Linux distribution to install with the Pip tool.   
+Read also the [wiki](https://wiki.wxpython.org/How%20to%20install%20wxPython) page of the wxPython.
 
-- You are using MacOsX with Python2.7. In this case you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython or find it with a third-party package manager, for example [homebrew](https://brew.sh/).  
+- You are using MacOsX with Python2.7. In this case you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it as a dependency. Also, you can find it with a third-party package manager, for example [homebrew](https://brew.sh/).  
 See the [binary wheel files (pre-compiled)](https://wxpython.org/pages/downloads/)     
 
-- You are using Windows with Python2.7 and you will need to download the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython and install it manually.   
+- You are using Windows with Python2.7, and like MacOsX you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it automatically as a dependency.   
 
 *Note for Windows users:*    
 
