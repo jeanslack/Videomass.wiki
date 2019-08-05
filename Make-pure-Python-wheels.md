@@ -10,9 +10,9 @@ extension .whl, which is the packaging standard for PyPi, and can also be instal
 
 Let's make sure we have the following tools for both Python2 and Python3:  
 
-- **pip**, The PyPA recommended tool for installing and removing Python packages.   
+- [pip](https://pypi.org/project/pip/), The PyPA recommended tool for installing and removing Python packages   
 
-- **wheel**, The wheel project provides a "bdist_wheel" command for setuptools. The files wheel can be installed with "pip".   
+- [wheel](https://pypi.org/project/wheel/), The wheel project provides a "bdist_wheel" command for setuptools. The files wheel can be installed with "pip" command.    
 
 ### building packages
 
