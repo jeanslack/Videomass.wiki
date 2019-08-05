@@ -1,8 +1,8 @@
 Videomass is hosted on [Python Package Index (PyPi)](https://pypi.org) and has the wheels for all Operative Systems that support Python. This means that you can quickly and easily installing Videomass with the pip tool independently of the used operating system.   
 
-On Windows and MacOs, when you use the pip tool with Python3 to install Videomass, wxPython Phoenix and the PyPubSub module will also be installed automatically if not yet installed. When instead you use the pip tool with Python2 to install Videomass the dependencies cannot be installed automatically.   
+On Windows and MacOs, when you use the pip tool with Python3 to install Videomass, wxPython Phoenix and the PyPubSub module will also be installed automatically if not yet installed. When instead you use the pip tool with Python2 to install Videomass the dependencies could not be installed automatically since the version of wxPython for Python2 is not available on PyPi.   
 
-Unfortunately I haven't found a python way to automate a dependency like wxPython on any Linux distribution, so you'll have to use your package manager.   
+Unfortunately I haven't found a python way to automate a dependency like wxPython on any Linux distribution, so you'll have to use your [package manager](https://en.wikipedia.org/wiki/Package_manager).   
 
 Finally, the dependencies are not always satisfied and so wxPython, Pip and FFmpeg should be installed manually. 
 
