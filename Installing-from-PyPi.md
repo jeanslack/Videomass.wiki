@@ -49,16 +49,21 @@ Or uninstall it
 
 If you have installed Videomass with the Pip tool but wxPython has not been installed automatically it means that: 
 
-- You are using Linux. You can try searching for it using your package manager using the following search terms: `python-wxgtk` for old wxPython Classic and/or `python3-wxgtk` for new wxPython Phoenix.   
-Otherwise you can see if a [binary wheel files (pre-compiled)](https://wxpython.org/pages/downloads/) is available for your Linux distribution to install with the Pip tool.   
-Read also the [wiki](https://wiki.wxpython.org/How%20to%20install%20wxPython) page of the wxPython.
+**1)** You are using Linux. You can try searching for it using your package manager using the following search terms:   
 
-- You are using MacOsX with Python2.7. In this case you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it as a dependency. Also, you can find it with a third-party package manager, for example [homebrew](https://brew.sh/).  
-See the [binary wheel files (pre-compiled)](https://wxpython.org/pages/downloads/)     
+- `python-wxgtk` for old wxPython Classic    
+- `python3-wxgtk` for new wxPython Phoenix.  
+   
+Otherwise you can see if a *binary wheel files* > [https://wxpython.org/pages/downloads/](https://wxpython.org/pages/downloads/) is available for your Linux distribution to install with the Pip tool.   
+Read also the [wiki](https://wiki.wxpython.org/How%20to%20install%20wxPython) page of the wxPython for more details.
 
-- You are using Windows with Python2.7, and like MacOsX you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it automatically as a dependency.   
+**2)** You are using MacOsX with Python2.7. If you don't want to switch to Python3, then you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it as a dependency.       
 
-*Note for Windows users:*    
+**3)** You are using Windows with Python2.7, and like MacOsX you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it automatically as a dependency.   
+
+***
+
+### Note for Windows users:  
 
 On Windows with wxPython Phoenix installation you should probably also install **vc_redist.x64.exe** or **vc_redist.x86.exe** (Visual Studio) compatible with your architecture, downloadable from [Microsoft's website](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Otherwise the wxPython module on Windows may not be loaded. Perhaps this problem may have been solved with the most updated versions. 
     
