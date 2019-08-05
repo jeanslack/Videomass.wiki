@@ -8,19 +8,11 @@ What we are going to get is a binary (build distribution) compatible with Python
 with Python3, and also a source package useful for any re-compilation. Both binaries will have the 
 extension .whl, which is the packaging standard for PyPi, and can also be installed with the pip tool.
 
-Let's make sure you have the following tools for Python2:  
+Let's make sure we have the following tools for both Python2 and Python3:  
 
-- **pip2** or **python-pip**, The PyPA recommended tool for installing Python packages   
+- **pip**, The PyPA recommended tool for installing and removing Python packages.   
 
-- **wheel** or **python-wheel**, The wheel project provides a "bdist_wheel" 
-command for setuptools. The files wheel can be installed with "pip2".  
-
-..and the following tools for Python3:
-
-- **pip3** or **python-pip3**, The PyPA recommended tool for installing Python packages   
-
-- **wheel** or **python-wheel**, The wheel project provides a "bdist_wheel" 
-command for setuptools. The files wheel can be installed with "pip3".   
+- **wheel**, The wheel project provides a "bdist_wheel" command for setuptools. The files wheel can be installed with "pip".   
 
 ### building packages
 
@@ -29,7 +21,7 @@ TAR or ZIP sources and extract the archive.
 
 - With a terminal window positioned inside to uncompress folder.
 
-- To get a distribution package compatible with Python2, type:
+- To get a distribution package compatible with Python2 (plus a compressed source file), type:
 
 ```
 python2 setup.py sdist bdist_wheel
