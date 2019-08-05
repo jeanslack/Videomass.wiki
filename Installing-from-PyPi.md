@@ -29,13 +29,13 @@ January 1, 2020 and then become obsolete.
 
 ### The Pip tool
 
-If you have a recent version of Python, you probably already have the Pip tool. 
+If you have a recent version of Python, you probably already have the pip tool. 
 Otherwise you will need to install it separately.   
 In the following link you will find useful explanations for each operating system:   
 
 <https://www.makeuseof.com/tag/install-pip-for-python/>.
 
-Once you have the Pip tool installed you can use it to install Videomass.
+Once you have the pip tool installed you can use it to install Videomass.
 
 `pip install -U videomass` 
 
@@ -47,23 +47,26 @@ Or uninstall it
 
 ### How to install wxPython
 
-If you have installed Videomass with the Pip tool but wxPython has not been installed automatically it means that: 
+If you have installed Videomass with the pip tool but wxPython has not been installed automatically it means that: 
 
-**1)** You are using Linux. You can try searching for it using your package manager using the following search terms:   
+**1)** You are a Linux user.   
+
+Then you can try searching for it with your [package manager](https://en.wikipedia.org/wiki/Package_manager) using the following search terms:   
 
 - `python-wxgtk` for old wxPython Classic    
 - `python3-wxgtk` for new wxPython Phoenix.  
-   
-Otherwise you can see if a *binary wheel files* > [https://wxpython.org/pages/downloads/](https://wxpython.org/pages/downloads/) is available for your Linux distribution to install with the Pip tool.   
-Read also the [wiki](https://wiki.wxpython.org/How%20to%20install%20wxPython) page of the wxPython for more details.
 
-**2)** You are using MacOsX with Python2.7. If you don't want to switch to Python3, then you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it as a dependency.       
+Otherwise you can search if a more updated release of wxPython Phoenix is available and compatible with your Linux distribution and install it with the pip tool:   
+[https://wxpython.org/pages/downloads/](https://wxpython.org/pages/downloads/)   
+[https://wiki.wxpython.org/How%20to%20install%20wxPython](https://wiki.wxpython.org/How%20to%20install%20wxPython)
 
-**3)** You are using Windows with Python2.7, and like MacOsX you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it automatically as a dependency.   
+**2)** You are a MacOs/Windows user with Python2.7 installed.   
+
+If you don't want to switch to Python3, then you should install the [old release](https://sourceforge.net/projects/wxpython/files/wxPython/) of the wxPython, which is not on [PyPi](https://pypi.org) and pip cannot install it as a dependency.         
 
 ***
 
-### Note for Windows users:  
+### Note for Windows users  
 
 On Windows with wxPython Phoenix installation you should probably also install **vc_redist.x64.exe** or **vc_redist.x86.exe** (Visual Studio) compatible with your architecture, downloadable from [Microsoft's website](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Otherwise the wxPython module on Windows may not be loaded. Perhaps this problem may have been solved with the most updated versions. 
     
@@ -73,7 +76,7 @@ On Windows with wxPython Phoenix installation you should probably also install *
 
 Videomass run even without FFmpeg installed, but it would be completely useless, of course.   
 
-- On Linux you can find it and install it with the package manager.
+- On Linux you can find it and install it with the [package manager](https://en.wikipedia.org/wiki/Package_manager).
 
 - On MacOsX you can install it with a third-party manager, for example [homebrew](https://brew.sh/).
 
