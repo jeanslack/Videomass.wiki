@@ -1,18 +1,40 @@
-### Essentials dependencies: 
+### Essentials dependencies
 
 - [Python >=3.7](https://www.python.org/)  
 - [wxPython4](https://wxpython.org/)
 - [PyPubSub](https://pypi.org/project/PyPubSub/) (install it with pip)
-- [pip](https://pypi.org/project/pip/)
+- [pip](https://pypi.org/project/pip/) (On Windows and MacOS it is included with Python3.7)
 - [ffmpeg](https://ffmpeg.org/)
 
-### Gnu/Linux:
-You can try searching for wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager) using the following search terms:   
-
-`python3-wxgtk`   
-
-If you can't find it with the package manager, try looking for it [here](https://extras.wxpython.org/wxPython4/extras/linux/) and try installing wxPython4 using the pip tool as explained in the following wiki:    
-
+#### Gnu/Linux
+You can try searching for wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager) using the following search terms:
+   
+`python3-wxgtk`  
+ 
+If you can't find it with the package manager, try looking for it [here](https://extras.wxpython.org/wxPython4/extras/linux/) and try installing wxPython4 using the pip tool as explained in the following wiki:
 <https://wiki.wxpython.org/How%20to%20install%20wxPython> 
 
-### MS Windows:
+Then install [FFmpeg](https://ffmpeg.org/) with your [package manager](https://en.wikipedia.org/wiki/Package_manager)
+
+#### MS Windows
+Note that an installer is available for Windows and contain everything you need to be used in standalone mode, without the need for anything else: https://sourceforge.net/projects/videomass2/files/   
+
+Minimum requirements are: Microsoft Windows 7 x86_64 or later (64-bit architectures only)   
+
+...But if you want to proceed with an installation from scratch, read the rest here:
+
+* Download and install a compatible version of Python3.7 for your architecture: https://www.python.org/downloads/windows/
+* Download a compatible version of FFmpeg for your architecture and install it manually or use the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally
+* Go to the Videomass wiki page and follow the explanation to install Videomass with pip: https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
+
+#### MAcOS
+Note that an installer is available for MacOS compatible with **Mojave**, **High Sierra** and **Sierra**. It contain everything you need to be used in standalone mode, without the need for anything else: https://sourceforge.net/projects/videomass2/files/   
+
+Minimum requirements are: Sierra x86_64 or later (64-bit architectures only)   
+
+...But if you want to proceed with an installation from scratch, read the rest here:   
+
+* On MacOS you can use a third-party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3.7 and FFmpeg.    
+Optionally you can download the statically compiled binaries of FFmpeg from  http://www.evermeet.cx/ffmpeg/.
+
+* Then go to the Videomass wiki page and follow the explanation to install Videomass with pip: https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
