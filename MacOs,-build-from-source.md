@@ -8,13 +8,9 @@ When this is finished, you can install homebrew!
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-### wxPython-Classic installation
-
-wxPython-Classic is not available from Python Packagin Index (Pypi) and it will most probably be 
-more convenient to install it with **homebrew**.   
-If you already install **homebrew**, than proceed to install wxPython with brew tool.
+### Python3 installation
 ```
-$ brew install wxpython
+$ brew install python3
 ```
 
 ### FFmpeg Installation
@@ -36,8 +32,8 @@ brew install ffmpeg --with-chromaprint --with-fdk-aac --with-fontconfig --with-f
 - By download the precompiled static binary files:   
 
 Go at this page <https://ffmpeg.zeranoe.com/builds/macos64/static/>, download your prefered file, then extract the archive.
-Inside the 'bin' folder you find the ffmpeg, ffprobe and ffplay binaries already to use with the terminal app or by Videomass3.
-Now, you can copy and paste all the 'bin' folder to '/Videomass3/MAcOsxSetup/FFMPEG_BIN/', or you can set the path later on Videomass3.   
+Inside the 'bin' folder you find the ffmpeg, ffprobe and ffplay binaries already to use with the terminal app or by Videomass.
+Now, you can copy and paste all the 'bin' folder to '/Videomass3/MAcOsxSetup/FFMPEG_BIN/', or you can set the path later on Videomass.   
 
 Also, If you want to get separately the ffmpeg, ffprobe and ffplay installers statically compiled and ready to install, you can download them at the following site:
 
@@ -54,23 +50,23 @@ To build a Videomass.app I suggest you create a virtual environment, also to avo
 <https://wiki.wxpython.org/wxPythonVirtualenvOnMac>      
 <https://www.metachris.com/2015/11/create-standalone-mac-os-x-applications-with-python-and-py2app/>   
 
-Note that inside Videomass sources already exists a setup.py with certain parameters for your MacOS, then make a virtual env inside Videomass sources, activate it and run setup.py:   
+Note that inside Videomass sources already exists a setup.py with certain parameters for your MacOS, then make a virtual env inside Videomass sources, activate it and install **setuptools** and **py2app** with pip tool, then run setup.py   
 ```
-~$ python setup.py py2app
+~$ python3 setup.py py2app --packages=wx
 ``` 
 This will create a self contained applet in the ./dist/ directory   
 
-**More details and resources:**   
+**More details and resources:** (outdated)   
 
 <https://setuptools.readthedocs.io/en/latest/setuptools.html#declaring-dependencies> 
 
 -Usage for get help:   
 
-`python setup.py py2app --help`   
+`python3 setup.py py2app --help`   
 
 -Usage for development and debug:   
 
-`python setup.py py2app -A`   
+`python3 setup.py py2app -A`   
 
 and then debug with terminal:   
 
