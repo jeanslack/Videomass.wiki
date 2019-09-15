@@ -33,7 +33,7 @@ Otherwise you can search if a more updated release of wxPython Phoenix is availa
 
 ### Note for Windows users  
 
-On Windows with wxPython Phoenix installation you should probably also install **vc_redist.x64.exe** or **vc_redist.x86.exe** (Visual Studio) compatible with your architecture, downloadable from [Microsoft's website](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Otherwise the wxPython module on Windows may not be loaded. Perhaps this problem may have been solved with the most updated versions. 
+On Windows with wxPython4 installation you should probably also install **vc_redist.x64.exe** or **vc_redist.x86.exe** (Visual Studio) compatible with your architecture, downloadable from [Microsoft's website](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Otherwise the wxPython module on Windows may not be loaded. Perhaps this problem may have been solved with the most updated versions. 
     
 ***
 
@@ -43,7 +43,7 @@ Videomass run even without FFmpeg installed, but it would be completely useless,
 
 - On Linux you can find it and install it with the [package manager](https://en.wikipedia.org/wiki/Package_manager).
 
-- On MacOsX you can install it with a third-party manager, for example [homebrew](https://brew.sh/) or download from  http://www.evermeet.cx/ffmpeg/.
+- On MacOsX you can install it with a third-party manager, for example [homebrew](https://brew.sh/) or download the statically compiled binaries from  http://www.evermeet.cx/ffmpeg/.
 
-- On Windows you will need to [download](https://ffmpeg.org/download.html) and install it manually
+- On Windows you will need to download and install it manually or use the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally
 
