@@ -2,7 +2,7 @@ Welcome to the Videomass wiki!
 
 Videomass is a desktop multimedia conversion application completely based on 
 [FFmpeg](https://ffmpeg.org/), able to convert audio and video in many different formats. It is 
-compatible with Python3 and the wxPython4 phoenix GUI framework, than it is
+compatible with Python3 and the wxPython4 phoenix GUI framework, then it is
 multi-platform and work on Linux, Unix, MacOs and Windows with same native look 
 and feel of each operating system.
 
