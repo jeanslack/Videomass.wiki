@@ -1,6 +1,6 @@
 Videomass is hosted on [PyPi (Python Package Index)](https://pypi.org) and has the wheels for all Operative Systems that support Python. This means that you can quickly and easily installing Videomass with the [pip](https://pypi.org/project/pip/) tool independently of the used operating system.   
 
-When using the [pip](https://pypi.org/project/pip/) tool on MS Windows and MacOS to install Videomass, if wxPython is not installed the [wxPython4](https://pypi.org/project/wxPython/4.0.6/) and the the [PyPubSub](https://pypi.org/project/PyPubSub/) modules will be installed automatically if not yet installed. On other OS as Gnu/Linux and FreeBsd only PyPubSub module will be installed not wxPython, the reason can be found [here](https://wxpython.org/pages/downloads/).   
+When using the [pip](https://pypi.org/project/pip/) tool on MS Windows and MacOS to install Videomass, the [wxPython4](https://pypi.org/project/wxPython/4.0.6/) and the the [PyPubSub](https://pypi.org/project/PyPubSub/) modules will be installed automatically if not yet installed. On other OS as Gnu/Linux and FreeBsd only PyPubSub module will be installed not wxPython, the reason can be found [here](https://wxpython.org/pages/downloads/).   
  
 ***  
 
