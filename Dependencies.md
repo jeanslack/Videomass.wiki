@@ -1,10 +1,20 @@
 ### Essentials dependencies
-
-- [Python >=3.7](https://www.python.org/)  
+   
+- [Python >=3.7](https://www.python.org/)
 - [wxPython4](https://wxpython.org/)
 - [PyPubSub](https://pypi.org/project/PyPubSub/) (install it with pip)
 - [pip](https://pypi.org/project/pip/) (On Windows and MacOS it is included with Python3.7)
-- [ffmpeg](https://ffmpeg.org/)
+- [ffmpeg](https://ffmpeg.org/) >= 3.2
+- ffprobe (for multimedia streams analysis, should be included with FFmpeg)  
+- ffplay (for playback, should be included with FFmpeg)
+
+### Optionals 
+
+- youtube-dl (https://pypi.org/project/youtube_dl/)(to download videos from the web)
+
+
+***
+
 
 #### Gnu/Linux
 You can try searching for wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager) using the following search terms:
