@@ -1,6 +1,6 @@
 ### Essentials dependencies
    
-- [Python >=3.7](https://www.python.org/)
+- [Python >=3.6](https://www.python.org/)
 - [wxPython4](https://wxpython.org/)
 - [PyPubSub](https://pypi.org/project/PyPubSub/) (install it with pip)
 - [pip](https://pypi.org/project/pip/) (On Windows and MacOS it is included with Python3.7)
