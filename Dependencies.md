@@ -1,30 +1,31 @@
 ### Essentials dependencies
    
-- [Python >=3.6](https://www.python.org/)
-- [wxPython4](https://wxpython.org/)
-- [PyPubSub](https://pypi.org/project/PyPubSub/) (install it with pip)
-- [pip](https://pypi.org/project/pip/) (On Windows and MacOS it is included with Python3.7)
-- [ffmpeg](https://ffmpeg.org/) >= 3.2
-- ffprobe (for multimedia streams analysis, should be included with FFmpeg)  
-- ffplay (for playback, should be included with FFmpeg)
+- [Python >=3.7](https://www.python.org/)
+- [wxPython4](https://wxpython.org/) GUI framework.   
+- [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package.   
+- [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
+- [ffmpeg](https://ffmpeg.org/) >= 3.2   
+- ffprobe, for multimedia streams analysis, should be included with FFmpeg.   
+- ffplay, for files playback, should be included with FFmpeg.   
+- [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
 
 ### Optionals 
+- [mpv](https://mpv.io/) media player for previewing URLs in different formats   
 
-- youtube-dl (https://pypi.org/project/youtube_dl/)(to download videos from the web)
+
 
 
 ***
 
 
 #### Gnu/Linux
-You can try searching for wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager) using the following search terms:
+Make sure you have installed Python> = 3.7, then install wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager).   
+You can try using the following search terms:
    
 `python3-wxgtk`  
  
 If you can't find it with the package manager, try looking for it [here](https://extras.wxpython.org/wxPython4/extras/linux/) and try installing wxPython4 using the pip tool as explained in the following wiki:
 <https://wiki.wxpython.org/How%20to%20install%20wxPython> 
-
-Then install [FFmpeg](https://ffmpeg.org/) with your [package manager](https://en.wikipedia.org/wiki/Package_manager)
 
 #### MS Windows
 Note that an installer is available for Windows and contain everything you need to be used in standalone mode, without the need for anything else: https://sourceforge.net/projects/videomass2/files/   
