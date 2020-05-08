@@ -9,14 +9,11 @@
 - ffplay, for files playback, should be included with FFmpeg.   
 - [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
 
-### Optionals 
+### Optional 
 - [mpv](https://mpv.io/) media player for previewing URLs in different formats   
 
 
-
-
 ***
-
 
 #### Gnu/Linux
 Make sure you have installed Python> = 3.7, then install wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager).   
@@ -35,7 +32,8 @@ Minimum requirements are: Microsoft Windows 7 x86_64 or later (64-bit architectu
 ...But if you want to proceed with an installation from scratch, read the rest here:
 
 * Download and install a compatible version of Python3.7 for your architecture: https://www.python.org/downloads/windows/
-* Download a compatible version of FFmpeg for your architecture and install it manually or use the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally
+* Download a compatible version of FFmpeg for your architecture and install it manually or use the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally. You can link them from Videomass preferences dialog on "Executable paths" tab.
+* Choose one of the ways to download [mpv](https://mpv.io/) player from https://mpv.io/installation/ and place the executable on one of the user paths set in the environment variables, so that mpv can be called with the command line.
 * Go to the Videomass wiki page and follow the explanation to install Videomass with pip: https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
 
 #### MAcOS
@@ -45,7 +43,6 @@ Minimum requirements are: Sierra x86_64 or later (64-bit architectures only)
 
 ...But if you want to proceed with an installation from scratch, read the rest here:   
 
-* On MacOS you can use a third-party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3.7 and FFmpeg.    
-Optionally you can download the statically compiled binaries of FFmpeg from  http://www.evermeet.cx/ffmpeg/.
+* On MacOS you can use a third-party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3.7, FFmpeg and optionally [mpv](https://mpv.io/) player. Instead, if you want download the statically compiled binaries of FFmpeg from  http://www.evermeet.cx/ffmpeg/ you can link them from Videomass preferences dialog on "Executable paths" tab.
 
-* Then go to the Videomass wiki page and follow the explanation to install Videomass with pip: https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
+* Finally, read how to install Videomass with pip on https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
