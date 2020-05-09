@@ -34,7 +34,7 @@ Minimum requirements are: Microsoft Windows 7 x86_64 or later (64-bit architectu
 * Download and install a compatible version of Python3.7 for your architecture: https://www.python.org/downloads/windows/
 * Download a compatible version of FFmpeg for your architecture and install it manually or use the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally. You can link them from Videomass preferences dialog on "Executable paths" tab.
 * Choose one of the ways to download [mpv](https://mpv.io/) player from https://mpv.io/installation/ and place the executable on one of the user paths set in the environment variables, so that mpv can be called with the command line.
-* Go to the Videomass wiki page and follow the explanation to install Videomass with pip: https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
+* [Finally, install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool)
 
 #### MAcOS
 Note that an installer is available for MacOS compatible with **Mojave**, **High Sierra** and **Sierra**. It contain everything you need to be used in standalone mode, without the need for anything else: https://sourceforge.net/projects/videomass2/files/   
@@ -45,4 +45,4 @@ Minimum requirements are: Sierra x86_64 or later (64-bit architectures only)
 
 * On MacOS you can use a third-party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3.7, FFmpeg and optionally [mpv](https://mpv.io/) player. Instead, if you want download the statically compiled binaries of FFmpeg from  http://www.evermeet.cx/ffmpeg/ you can link them from Videomass preferences dialog on "Executable paths" tab.
 
-* Finally, read how to install Videomass with pip on https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool
+* [Finally, install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool)
