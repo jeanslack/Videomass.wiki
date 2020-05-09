@@ -5,8 +5,8 @@
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package.   
 - [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
 - [ffmpeg](https://ffmpeg.org/) >= 3.2   
-- ffprobe, for multimedia streams analysis, should be included with FFmpeg.   
-- ffplay, for files playback, should be included with FFmpeg.   
+- ffprobe, multimedia streams analysis, should be included with FFmpeg.   
+- ffplay, files playback, should be included with FFmpeg.   
 - [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
 
 ### Optional 
@@ -16,7 +16,7 @@
 ***
 
 #### Gnu/Linux
-Make sure you have installed Python> = 3.7, then install wxPython4 with your [package manager](https://en.wikipedia.org/wiki/Package_manager).   
+Make sure you have installed Python> = 3.7, then install wxPython4 with your [package manager (https://en.wikipedia.org/wiki/Package_manager).   
 You can try using the following search terms:
    
 `python3-wxgtk`  
