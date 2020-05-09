@@ -33,7 +33,7 @@ Minimum requirements are: Microsoft Windows 7 x86_64 or later (64-bit architectu
 
 * Download and install a compatible version of Python3.7 for your architecture: https://www.python.org/downloads/windows/
 * Download a compatible version of FFmpeg for your architecture and install it manually or use the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally. You can link them from Videomass preferences dialog on "Executable paths" tab.
-* Choose one of the ways to download [mpv](https://mpv.io/) player from https://mpv.io/installation/ and place the executable on one of the user paths set in the environment variables, so that mpv can be called with the command line.
+* Choose one of the ways to download [mpv](https://mpv.io/) player from https://mpv.io/installation/ and place the executable on one of the user paths set in the environment variables, so that mpv can be called with the command line, or set the path of the executable from the Videomass setup dialog in the executable paths tab, so that you can use mpv from any user path.
 * [Finally, install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-tool)
 
 #### MAcOS
