@@ -5,12 +5,12 @@
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package.   
 - [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
 - [ffmpeg](https://ffmpeg.org/) >= 3.2   
-- ffprobe, multimedia streams analysis, should be included with FFmpeg.   
-- ffplay, files playback, should be included with FFmpeg.   
+- ffprobe, for multimedia streams analysis should be included with FFmpeg.   
+- ffplay, for files playback should be included with FFmpeg.   
 - [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
 
 ### Optional 
-- [mpv](https://mpv.io/) media player for previewing URLs in different formats   
+- [mpv](https://mpv.io/) for previewing URLs in different formats and qualities.   
 
 
 ***
