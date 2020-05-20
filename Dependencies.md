@@ -11,6 +11,7 @@
 
 ### Optional 
 - [mpv](https://mpv.io/) for previewing URLs in different formats and qualities.   
+- [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
 
 
 ***
