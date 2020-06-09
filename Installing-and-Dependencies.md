@@ -35,7 +35,7 @@ port of wxPython. Then read how to [Install wxPython-Phoenix using pip](https://
 ```
 Done! You are now ready to [install Videomass with pip](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-Python-pip) where the other dependencies will be automatically resolved.
 
-> <ins>**Note**</ins> If you don't install Videomass with pip but you just want to [start Videomass](https://github.com/jeanslack/Videomass/wiki/How-to-start-Videomass) directly from the source code you should also manually install the remaining dependencies:
+> <ins>**Note**</ins> If you don't install Videomass with pip but you just want to [start Videomass](https://github.com/jeanslack/Videomass/wiki/Start-Videomass-from-source-code) directly from the source code you should also manually install the remaining dependencies:
 ```
 ~$ python3 -m pip install youtube_dl PyPubSub
 ```
