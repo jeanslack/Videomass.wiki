@@ -4,7 +4,7 @@
 > <ins>**Note:**</ins>   
 > - the following examples are applied on the terminal of a Linux distribution, but they can also be done on FreeBSD, MacOs and MS Windows in a similar way.   
 
-Videomass can be run without installing it, just download and unzip the [source code](https://github.com/jeanslack/Videomass/releases) archive and executing the "launcher" script inside the directory: 
+Videomass can be run without installing it, just download and unzip the latest [source code](https://github.com/jeanslack/Videomass/releases) archive and executing the "launcher" script inside the directory: 
    
 1. First extract the *.tar.gz* or *.zip* archives just you downloaded:   
 `~$ tar -zxvf Videomass-2.7.0.tar.gz`   
