@@ -6,14 +6,14 @@
 
 Videomass can be run without installing it, just download and unzip the [source code](https://github.com/jeanslack/Videomass/releases) archive and executing the "launcher" script inside the directory: 
    
-- First extract the *.tar.gz* or *.zip* archives just you downloaded:   
+1. First extract the *.tar.gz* or *.zip* archives just you downloaded:   
 `~$ tar -zxvf Videomass-2.7.0.tar.gz`   
 `~$ unzip Videomass.2.7.0.zip`  
 
-- Browse inside the Videomass folder:   
+2. Browse inside the Videomass folder:   
 `~$ cd Videomass-2.7.0`   
 
-- Execute the Videomass launcher:   
+3. Execute the Videomass launcher:   
 `~/Videomass-2.7.0$ python3 launcher`   
 
 If you want cloning Videomass from repository make sure you have installed `git`, then clone Videomass with:
