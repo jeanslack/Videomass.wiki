@@ -1,0 +1,17 @@
+Videomass is hosted on [PyPi (Python Package Index)](https://pypi.org/project/videomass/) and has the wheels for all Operative Systems that support Python. This means that you can quickly and easily installing Videomass with the [pip](https://pypi.org/project/pip/) command independently of the used operating system.   
+
+When using the [pip](https://pypi.org/project/pip/) command to install Videomass on MS-Windows and Mac-OS, the [wxPython-Phoenix](https://pypi.org/project/wxPython/), [PyPubSub](https://pypi.org/project/PyPubSub/) and [youtube_dl](https://pypi.org/project/youtube_dl/) packages will be installed automatically if not yet installed. On Gnu/Linux and FreeBsd only PyPubSub and youtube-dl modules will be installed not wxPython (the reason can be found [here](https://wxpython.org/pages/downloads/)), so you should install wxPython-Phoenix manually.   
+***
+Before proceeding visit the [Installing and Dependencies](https://github.com/jeanslack/Videomass/wiki/Installing-and-Dependencies) page, as not all dependencies will be installed automatically with the pip command.
+***  
+
+Once you have the pip installed you can use it to install Videomass.
+
+`python3 -m pip install -U videomass` 
+
+Or uninstall it
+
+`python3 -m pip uninstall videomass`
+    
+***
+
