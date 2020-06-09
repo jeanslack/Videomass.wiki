@@ -12,6 +12,11 @@ Once you have the pip installed you can use it to install Videomass.
 Or uninstall it
 
 `python3 -m pip uninstall videomass`
+
+> <ins>**Note:**</ins>
+> - On Linux and FreeBSD a launcher should be even created in the application 
+launcher of your desktop environment.   
+> - To start Videomass on Mac-Os and MS-Windows open a console and just write 
+`videomass` command.   
     
 ***
-
