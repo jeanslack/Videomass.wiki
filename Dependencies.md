@@ -17,9 +17,10 @@
 
 ### Gnu/Linux
 - Make sure you have installed `python3` >=3.7 
-- Use your package manager to install `ffmpeg (which also includes ffprobe an ffplay)`
-- Use your package manager to install `pip` for python3 (pip3) 
-- Use your package manager to install `wxPython-Phoenix`
+- Use your package manager to install the following packages: 
+   - `ffmpeg` (which also includes ffprobe an ffplay)
+   - `pip` for python3 (pip3)
+   - `wxPython-Phoenix`
 
 e.g on Ubuntu/Linux Mint/Debian and derivatives you can install them with:   
 ```
