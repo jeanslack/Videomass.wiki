@@ -2,7 +2,7 @@
 **Before continuing, make sure you have installed at least the [required dependencies](https://github.com/jeanslack/Videomass/wiki/Installing-and-Dependencies)**
 ***
 > <ins>**Note:**</ins>   
-> the following examples are applied on the terminal of a Linux distribution, but they can also be done on FreeBSD, MacOs and MS Windows in a similar way.   
+> - the following examples are applied on the terminal of a Linux distribution, but they can also be done on FreeBSD, MacOs and MS Windows in a similar way.   
 
 Videomass can be run without installing it, just download and unzip the [source code](https://github.com/jeanslack/Videomass/releases) archive and executing the "launcher" script inside the directory: 
    
