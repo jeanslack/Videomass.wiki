@@ -1,16 +1,16 @@
 ### Essentials dependencies
    
-- [Python >=3.7](https://www.python.org/)
+- [Python](https://www.python.org/) >=3.7 <4.0
 - [wxPython-Phoenix](https://wxpython.org/) GUI toolkit.   
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package.   
 - [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
-- [ffmpeg](https://ffmpeg.org/) >= 3.2   
+- [ffmpeg](https://ffmpeg.org/) >= 3.2  
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.   
 - [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
 
 ### Optional 
-- [mpv](https://mpv.io/) for previewing URLs in different formats and qualities.   
+- [mpv](https://mpv.io/) for previewing video URLs in different formats and qualities.   
 - [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
 
 ***
