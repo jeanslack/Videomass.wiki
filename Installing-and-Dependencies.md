@@ -24,20 +24,20 @@
 
 e.g on Ubuntu/Linux Mint/Debian and derivatives you can install them with:   
 ```
-~# apt install ffmpeg python3-pip python3-wxgtk4.0
+# apt install ffmpeg python3-pip python3-wxgtk4.0
 ```    
 > If you can't install `python3-wxgtk4.0` (wxPython-Phoenix) with the package manager or want a more updated version of that, looking for it [here](https://extras.wxpython.org/wxPython4/extras/linux/) and find the folder name of the Linux distro that most closely matches the one you want to install on, and decide if you want the gtk3 or gtk2
 port of wxPython. Then read how to [Install wxPython-Phoenix using pip](https://wiki.wxpython.org/How%20to%20install%20wxPython#Installing_wxPython-Phoenix_using_pip).
 >
 > Here is an example for installing wxPython gtk3 on Ubuntu 20.04:   
 ```
-~$ python3 -m pip install -U -f https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-20.04 wxPython
+$ python3 -m pip install -U -f https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-20.04 wxPython
 ```
 Done! You are now ready to [install Videomass with pip](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-Python-pip) where the other dependencies will be automatically resolved.
 
 > <ins>**Note**</ins> If you don't install Videomass with pip but you just want to [start Videomass](https://github.com/jeanslack/Videomass/wiki/Start-Videomass-from-source-code) directly from the source code you should also manually install the remaining dependencies:
 ```
-~$ python3 -m pip install youtube_dl PyPubSub
+$ python3 -m pip install youtube_dl PyPubSub
 ```
 
 ***
