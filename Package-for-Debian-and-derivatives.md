@@ -1,6 +1,6 @@
 
 *** 
-### This wiki page explains how to make a Videomass debian source package for distribution and alternatively how to build and install a .deb file.  
+**This wiki page explains how to make a Videomass [`debian source package`](https://wiki.debian.org/Packaging/SourcePackage) for distribution and alternatively how to build and install a `.deb` file** 
 ***
 
 **Required dependencies for building**: 
