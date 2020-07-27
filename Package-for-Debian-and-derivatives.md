@@ -1,6 +1,8 @@
 
 *** 
-**This wiki page explains how to make a Videomass [`debian source package`](https://wiki.debian.org/Packaging/SourcePackage) for distribution and alternatively how to build and install a `.deb` file from upstream source code** 
+### This wiki page explains how to:   
+- **Make a Videomass [`debian source package`](https://wiki.debian.org/Packaging/SourcePackage) from upstream source code (for distribution)**
+- **Build and install a `.deb` file in your Debian or derivative OS** 
 ***
 
 **Required dependencies for building**: 
@@ -14,10 +16,10 @@
    
 `$ sudo apt update && apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts`
 ***
-- clone videomass repo   
+- Clone videomass repo   
     `$ git clone https://github.com/jeanslack/Videomass`   
     
-- or (optionally) download a certain release (substitute `v?.?.?` with tag release)   
+- Or (optionally) download a certain release (substitute `v?.?.?` with tag release)   
     `$ git clone --depth 1 --branch v?.?.? https://github.com/jeanslack/Videomass`   
 
 - Browse into Videomass root directory   
@@ -32,7 +34,7 @@
 - Use **debmake** command to create the debian packaging structure   
      `$ debmake -a videomass-?.?.?.tar.gz -b:python3`
     
-- browse into videomass directory   
+- Browse into videomass directory   
      `$ cd videomass-?.?.?/`
  
 - Edit `debian/changelog` file inside `videomass-?.?.?` and replace `UNRELEASED` row with specified Debian release e.g. `unstable`, `bionic`, `focal`, etc. then save it.
