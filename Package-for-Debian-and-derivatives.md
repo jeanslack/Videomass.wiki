@@ -26,18 +26,18 @@
     `$ cd Videomass/`
 
 - Make a source distribution tarball   
-    `$ python3 setup.py sdist`     
-
-- Now we are ready to work with the **Debian source packaging** (substitute `?.?.?` with version in use)    
+    `$ python3 setup.py sdist`        
     `$ cd dist/`   
 
-- Use **debmake** command to create the debian packaging structure   
+- Use **debmake** command to create the debian packaging structure (substitute `?.?.?` with version in use)   
      `$ debmake -a videomass-?.?.?.tar.gz -b:python3`
     
-- Browse into videomass directory   
+- Browse into videomass distribuition directory   
      `$ cd videomass-?.?.?/`
  
-- Edit `debian/changelog` file inside `videomass-?.?.?` and replace `UNRELEASED` row with specified Debian release e.g. `unstable`, `bionic`, `focal`, etc. then save it.
+- Edit changelog file    
+    Inside `videomass-?.?.?/debian` edit the `changelog` file and replace `UNRELEASED` row with specified Debian release 
+    e.g. `unstable`, `bionic`, `focal`, etc. then save it.
 
 - To generate a debian source package type:   
     `$ debuild -S` (you could add the `-sa` option to digitally sign)    
@@ -55,6 +55,7 @@
     `$ sudo dpkg -i python3-videomass_?.?.?-1_all.deb`     
 
 #### Resources:
+- https://www.debian.org/doc/manuals/debmake-doc/ch04.en.html
 - https://wiki.debian.org/SimplePackagingTutorial
 - https://wiki.debian.org/CreatePackageFromPPA#Install_the_Debian_SDK
 - https://wiki.debian.org/Python/LibraryStyleGuide
