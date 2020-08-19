@@ -16,10 +16,8 @@
    
 `$ sudo apt update && apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts`
 ***
-- Clone videomass repo   
-    `$ git clone https://github.com/jeanslack/Videomass`   
-    
-- Or (optionally) download a certain release (substitute `v?.?.?` with tag release)   
+  
+- Download latest release (substitute `v?.?.?` with tag release)   
     `$ git clone --depth 1 --branch v?.?.? https://github.com/jeanslack/Videomass`   
 
 - Browse into Videomass root directory   
