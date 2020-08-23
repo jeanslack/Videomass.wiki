@@ -14,7 +14,7 @@
 - dh-python
 - devscripts
    
-`$ sudo apt update && apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts`
+`$ sudo apt update && apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts debmake`
 ***
   
 - Download latest release (substitute `v?.?.?` with tag release)   
