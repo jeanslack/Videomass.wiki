@@ -1,6 +1,6 @@
 ### Essentials dependencies
    
-- [Python](https://www.python.org/) >=3.7 <4.0
+- [Python](https://www.python.org/) >=3.6.9 <4.0
 - [wxPython-Phoenix](https://wxpython.org/) GUI toolkit.   
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package.   
 - [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
