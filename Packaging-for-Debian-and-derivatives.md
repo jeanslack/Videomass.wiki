@@ -16,7 +16,7 @@
 - debmake
    
 ```
-$ sudo apt update && apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts debmake
+$ sudo apt update && sudo apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts debmake
 ```
 ***
   
