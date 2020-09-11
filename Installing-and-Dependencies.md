@@ -9,8 +9,7 @@
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.   
 - [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
 
-### Optional 
-- [mpv](https://mpv.io/) for previewing video URLs in different formats and qualities.   
+### Optional   
 - [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
 
 ***
