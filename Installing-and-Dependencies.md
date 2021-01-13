@@ -2,7 +2,8 @@
    
 - [Python](https://www.python.org/) >=3.6.9 <4.0
 - [wxPython-Phoenix](https://wxpython.org/) GUI toolkit.   
-- [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package.   
+- [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package. 
+- [requests >= 2.21.0](https://pypi.org/project/requests/) Requests is a simple, yet elegant HTTP library.  
 - [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
 - [ffmpeg](https://ffmpeg.org/) >= 3.2  
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
