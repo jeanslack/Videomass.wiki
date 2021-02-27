@@ -49,6 +49,6 @@ $ python3 -m pip install youtube_dl PyPubSub requests
 
 ***
 
-### MAcOS
+### Mac OS X
  * I suggest using a third party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3 >=3.7, pip3 and FFmpeg. But you can also use the [Mac OS X installers](https://www.python.org/downloads/mac-osx/) available on the official Python web page to install Python, which should also include the pip tool. You may also want to use statically compiled FFmpeg binaries from https://ffmpeg.org/download.html#build-mac and link them from Videomass setup dialog on "FFmpag" tab or during wizard setup.
 * Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
