@@ -3,8 +3,8 @@
 - [Python](https://www.python.org/) >=3.6.9 <4.0
 - [wxPython-Phoenix](https://wxpython.org/) GUI toolkit.   
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package. 
-- [requests >= 2.21.0](https://pypi.org/project/requests/) Requests is a simple, yet elegant HTTP library.  
-- [pip](https://pypi.org/project/pip/) On Windows and MacOS it is included with Python3.7   
+- [requests](https://pypi.org/project/requests/) >= 2.21.0 Requests is a simple, yet elegant HTTP library.  
+- [pip](https://pypi.org/project/pip/) 
 - [ffmpeg](https://ffmpeg.org/) >= 3.2  
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.   
@@ -33,11 +33,11 @@ port of wxPython. Then read how to [Install wxPython-Phoenix using pip](https://
 ```
 $ python3 -m pip install -U -f https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-20.04 wxPython
 ```
-Done! now [install Videomass with pip](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command) the other dependencies will be automatically resolved.
+Use pip to [install Videomass](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command), dependencies will be auto-installed in according to setup.
 
-> <ins>**Note**</ins> If you don't install Videomass with pip but you just want to [start Videomass](https://github.com/jeanslack/Videomass/wiki/Start-Videomass-from-source-code) directly from the source code you should also manually install the remaining dependencies:
+> <ins>**Note**</ins> If you don't install Videomass with pip, but you just want to [start Videomass](https://github.com/jeanslack/Videomass/wiki/Start-Videomass-from-source-code) directly from the source code, you should also manually install the remaining dependencies:
 ```
-$ python3 -m pip install youtube_dl PyPubSub
+$ python3 -m pip install youtube_dl PyPubSub requests
 ```
 
 ***
