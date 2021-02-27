@@ -44,11 +44,11 @@ $ python3 -m pip install youtube_dl PyPubSub requests
 
 ### MS Windows
 * Download and install a compatible version of Python3 >=3.7 for your architecture: https://www.python.org/downloads/windows/
-* Download and unzip a compatible version of FFmpeg for your architecture using the statically compiled binaries from https://ffmpeg.zeranoe.com/builds/ and use them locally. You can link them from Videomass setup dialog on "Executable paths" tab.
-* [Finally, install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
+* Download and unzip a compatible version of FFmpeg for your architecture using the statically compiled binaries from https://ffmpeg.org/download.html#build-windows and use them locally. You can link them from Videomass setup dialog on "FFmpag" tab or during wizard setup.
+* Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
 
 ***
 
 ### MAcOS
- * On MacOS you can use a third-party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3.7, FFmpeg. Instead, if you want download the statically compiled binaries of FFmpeg from  http://www.evermeet.cx/ffmpeg/ you can link them from Videomass preferences dialog on "Executable paths" tab.
-* [Finally, install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
+ * I suggest using a third party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3 >=3.7, pip3 and FFmpeg. But you can also use the [Mac OS X installers](https://www.python.org/downloads/mac-osx/) available on the official Python web page to install Python, which should also include the pip tool. You may also want to use statically compiled FFmpeg binaries from https://ffmpeg.org/download.html#build-mac and link them from Videomass setup dialog on "FFmpag" tab or during wizard setup.
+* Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
