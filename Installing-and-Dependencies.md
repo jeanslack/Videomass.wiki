@@ -26,7 +26,7 @@ e.g on Ubuntu/Linux Mint/Debian and derivatives you can install them with:
 ```
 # apt install ffmpeg python3-pip python3-wxgtk4.0
 ```    
-> If you can't install `python3-wxgtk4.0` (wxPython-Phoenix) with the package manager or want a more updated version of that, looking for it [here](https://extras.wxpython.org/wxPython4/extras/linux/) and find the folder name of the Linux distro that most closely matches the one you want to install on, and decide if you want the gtk3 or gtk2
+> If you can't install `python3-wxgtk4.0` (wxPython-Phoenix) with the official package manager or want a more updated version of that, looking for it [here](https://extras.wxpython.org/wxPython4/extras/linux/) and find the folder name of the Linux distro that most closely matches the one you want to install on, and decide if you want the gtk3 or gtk2
 port of wxPython. Then read how to [Install wxPython-Phoenix using pip](https://wiki.wxpython.org/How%20to%20install%20wxPython#Installing_wxPython-Phoenix_using_pip).
 >
 > Here is an example for installing wxPython gtk3 on Ubuntu 20.04:   
@@ -44,11 +44,11 @@ $ python3 -m pip install youtube_dl PyPubSub requests
 
 ### MS Windows
 * Download and install a compatible version of Python3 >=3.7 for your architecture: https://www.python.org/downloads/windows/
-* Download and unzip a compatible version of FFmpeg for your architecture using the statically compiled binaries from https://ffmpeg.org/download.html#build-windows and use them locally. You can link them from Videomass setup dialog on "FFmpag" tab or during wizard setup.
+* Download and unzip a compatible version of FFmpeg for your architecture using the statically compiled binaries from https://www.ffmpeg.org/download.html and use them locally. You can link them from Videomass setup dialog on "FFmpeg" tab or during wizard setup.
 * Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
 
 ***
 
 ### Mac OS X
- * I suggest using a third party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3 >=3.7, pip3 and FFmpeg. But you can also use the [Mac OS X installers](https://www.python.org/downloads/mac-osx/) available on the official Python web page to install Python, which should also include the pip tool. You may also want to use statically compiled FFmpeg binaries from https://ffmpeg.org/download.html#build-mac and link them from Videomass setup dialog on "FFmpag" tab or during wizard setup.
+ * I suggest using a third party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3 >=3.7, pip3 and FFmpeg. But you can also use the [Mac OS X installers](https://www.python.org/downloads/mac-osx/) available on the official Python web page, which should also include the pip tool. You may also want to use statically compiled FFmpeg binaries from https://www.ffmpeg.org/download.html and link them from Videomass setup dialog on "FFmpeg" tab or during wizard setup.
 * Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
