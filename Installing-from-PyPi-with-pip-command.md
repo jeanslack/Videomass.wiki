@@ -25,8 +25,8 @@ $ python3
 Python 3.7.3 (default, Dec 20 2019, 18:57:59) 
 [GCC 8.3.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
->>> from videomass3 import Videomass3
->>> Videomass3.main()
+>>> from videomass3 import vdms3
+>>> vdms3.main()
 ``` 
 
 ### Uninstall Videomass
