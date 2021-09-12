@@ -1,10 +1,10 @@
 ***
-**Before continuing, make sure you have installed at least the [required dependencies](https://github.com/jeanslack/Videomass/wiki/Installing-and-Dependencies)**
+**Before continuing, make sure you have installed at least the [Installing dependencies](https://github.com/jeanslack/Videomass/wiki/Installing-dependencies)**
 ***
 > <ins>**Note:**</ins>   
 > - the following examples are applied on the terminal of a Linux distribution, but they can also be done on FreeBSD, MacOs and MS Windows in a similar way.   
 
-Videomass can be run without installing it, just download and unzip the latest [source code](https://github.com/jeanslack/Videomass/releases) archive and executing the "launcher" script inside the directory: 
+Videomass can be run without installing it, just download and unzip the latest snapshot of [source code](https://github.com/jeanslack/Videomass/archive/refs/heads/master.zip) and executing the "launcher" script: 
    
 1. First extract the *.tar.gz* or *.zip* archives just you downloaded:   
 `$ tar -zxvf Videomass-2.7.0.tar.gz`   
@@ -14,7 +14,7 @@ Videomass can be run without installing it, just download and unzip the latest [
 `$ cd Videomass-2.7.0`   
 
 3. Execute the Videomass launcher:   
-`Videomass-2.7.0$ python3 launcher`   
+`python3 launcher`   
 
 If you want cloning Videomass from repository make sure you have installed `git`, then clone Videomass with:
 ```
