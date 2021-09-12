@@ -1,4 +1,4 @@
-### Essentials dependencies
+### Required
    
 - [Python](https://www.python.org/) >=3.6.9 <4.0
 - [wxPython-Phoenix](https://wxpython.org/) GUI toolkit.   
@@ -33,22 +33,18 @@ port of wxPython. Then read how to [Install wxPython-Phoenix using pip](https://
 ```
 $ python3 -m pip install -U -f https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-20.04 wxPython
 ```
-Use pip to [install Videomass](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command), dependencies will be auto-installed in according to setup.
-
-> <ins>**Note**</ins> If you don't install Videomass with pip, but you just want to [start Videomass](https://github.com/jeanslack/Videomass/wiki/Start-Videomass-from-source-code) directly from the source code, you should also manually install the remaining dependencies:
-```
-$ python3 -m pip install youtube_dl PyPubSub requests
-```
 
 ***
 
 ### MS Windows
-* Download and install a compatible version of Python3 >=3.7 for your architecture: https://www.python.org/downloads/windows/
-* Download and unzip a compatible version of FFmpeg for your architecture using the statically compiled binaries from https://www.ffmpeg.org/download.html and use them locally. You can link them from Videomass setup dialog on "FFmpeg" tab or during wizard setup.
-* Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
+* Download and install a compatible version of [Python3 >=3.7](https://www.python.org/downloads/windows/) for your architecture
+* Download and unzip a compatible version of [FFmpeg](https://www.ffmpeg.org/download.html) for your architecture using the statically compiled binaries and use them locally. You can link them from Videomass setup dialog on "FFmpeg" tab or during wizard setup.
 
 ***
 
 ### Mac OS X
  * I suggest using a third party package manager like [Homebrew](https://brew.sh/) or [Macport](https://www.macports.org/) to install Python3 >=3.7, pip3 and FFmpeg. But you can also use the [Mac OS X installers](https://www.python.org/downloads/mac-osx/) available on the official Python web page, which should also include the pip tool. You may also want to use statically compiled FFmpeg binaries from https://www.ffmpeg.org/download.html and link them from Videomass setup dialog on "FFmpeg" tab or during wizard setup.
-* Finally, [install Videomass with pip command](https://github.com/jeanslack/Videomass/wiki/Installing-from-PyPi-with-pip-command)
+ 
+### You may also see: 
+* [Installation using pip](https://github.com/jeanslack/Videomass/wiki/Installation-using-pip)   
+* [Run Videomass from source code](https://github.com/jeanslack/Videomass/wiki/Run-Videomass-from-source-code), you should also manually install the remaining dependencies: `python3 -m pip install youtube_dl PyPubSub requests`
