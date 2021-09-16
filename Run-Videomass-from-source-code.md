@@ -16,7 +16,7 @@ Videomass can be run without installing it, just download [Source Code](https://
 `$ cd Videomass-2.7.0`   
 
 4. Execute the Videomass launcher:   
-`python3 launcher`   
+`$ python3 launcher`   
 
 Videomass can also be run in interactive mode with the Python interpreter too, always within the same unpacked directory or cloned directory:      
 ```Python
