@@ -8,8 +8,8 @@ Videomass is hosted on [PyPi (Python Package Index)](https://pypi.org/project/vi
 > <ins>**Gnu/Linux and FreeBSD:**</ins> only [PyPubSub](https://pypi.org/project/PyPubSub/), [youtube_dl](https://pypi.org/project/youtube_dl/) and [requests](https://pypi.org/project/requests/) packages will be installed, not wxPython (the reason can be found [here](https://wxpython.org/pages/downloads/)).  
 So, you should install wxPython-Phoenix manually using your official package manager or using pip to install a [specific version of wxPython](https://extras.wxpython.org/wxPython4/extras/linux/) compatible with your system.  
 
-### Updating Videomass and youtube-dl
-`python3 -m pip install -U videomass youtube_dl`
+### Updating Videomass, youtube-dl and yt-dlp
+`python3 -m pip install -U videomass youtube_dl yt_dlp`
   
 ### Run Videomass
 
@@ -26,8 +26,8 @@ $ python3
 Python 3.7.3 (default, Dec 20 2019, 18:57:59) 
 [GCC 8.3.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
->>> from videomass3 import vdms3
->>> vdms3.main()
+>>> from videomass import gui_app
+>>> gui_app.main()
 ``` 
 
 ### Uninstall Videomass
