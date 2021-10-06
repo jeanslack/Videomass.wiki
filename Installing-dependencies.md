@@ -8,7 +8,9 @@
 - [ffmpeg](https://ffmpeg.org/) >= 3.2  
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.   
-- [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web   
+- [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web  
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) a fork of youtube-dl (updated and promising)  
+
 
 ### Optional   
 - [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
@@ -47,4 +49,4 @@ $ python3 -m pip install -U -f https://extras.wxpython.org/wxPython4/extras/linu
  
 ### You may also see: 
 * [Installation using pip](https://github.com/jeanslack/Videomass/wiki/Installation-using-pip)   
-* [Run Videomass from source code](https://github.com/jeanslack/Videomass/wiki/Run-Videomass-from-source-code), you should also manually install the remaining dependencies: `python3 -m pip install youtube_dl PyPubSub requests`
+* [Run Videomass from source code](https://github.com/jeanslack/Videomass/wiki/Run-Videomass-from-source-code), you should also manually install the remaining dependencies: `python3 -m pip install youtube_dl yt_dlp PyPubSub requests`
