@@ -4,16 +4,16 @@
 > the following examples are applied on the terminal of a Linux distribution, but they can also be done on [FreeBSD](https://www.freebsd.org/), [MacOs](https://en.wikipedia.org/wiki/MacOS) and [MS-Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) in a similar way. 
 ***  
 
-Videomass can be run without installing it, just download [Source Code](https://github.com/jeanslack/Videomass/releases/latest/download/) or the latest development [Snapshot](https://github.com/jeanslack/Videomass/archive/refs/heads/master.zip) or by cloning Videomass from git repository `$ git clone https://github.com/jeanslack/Videomass.git`
+Videomass can be run without installing it, just download latest [Source code](https://github.com/jeanslack/Videomass/releases/latest) release or the repo [Snapshot](https://github.com/jeanslack/Videomass/archive/refs/heads/master.zip) or by cloning the repo snapshot `$ git clone https://github.com/jeanslack/Videomass.git`
    
 1. If *.tar.gz*:   
-`$ tar -zxvf Videomass-2.7.0.tar.gz`  
+`$ tar -zxvf Videomass-3.4.8.tar.gz`  
 
 2. If *.zip*:   
-`$ unzip Videomass.2.7.0.zip`  
+`$ unzip Videomass.3.4.8.zip`  
 
 3. Browse inside the Videomass folder:   
-`$ cd Videomass-2.7.0`   
+`$ cd Videomass-3.4.8`   
 
 4. Execute the Videomass launcher:   
 `$ python3 launcher`   
@@ -24,7 +24,7 @@ $ python3
 Python 3.7.3 (default, Dec 20 2019, 18:57:59) 
 [GCC 8.3.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
->>> from videomass3 import vdms3
->>> vdms3.main()
+>>> from videomass import gui_app
+>>> gui_app.main()
 ``` 
 
