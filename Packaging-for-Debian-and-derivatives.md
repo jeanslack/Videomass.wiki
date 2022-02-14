@@ -6,7 +6,7 @@
 ***
 
 **Required dependencies for building**: 
-- Python >=3.6.9 <4.0
+- Python >= 3.7.0 <4.0
 - python3-pip
 - python3-setuptools
 - python3-all
