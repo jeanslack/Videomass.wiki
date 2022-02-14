@@ -1,24 +1,24 @@
 ### Required
    
-- [Python](https://www.python.org/) >=3.6.9 <4.0
-- [wxPython-Phoenix](https://wxpython.org/) GUI toolkit.   
+- [Python](https://www.python.org/) >= 3.7.0 <4.0
+- [wxPython-Phoenix](https://wxpython.org/) GUI toolkit >= 4.0.7   
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package. 
 - [requests](https://pypi.org/project/requests/) >= 2.21.0 Requests is a simple, yet elegant HTTP library.  
 - [pip](https://pypi.org/project/pip/) 
-- [ffmpeg](https://ffmpeg.org/) >= 3.2  
+- [ffmpeg](https://ffmpeg.org/) >= 4.3  
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
-- [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.   
-- [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web  
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) a fork of youtube-dl (updated and promising)  
+- [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.    
 
 
 ### Optional   
+- [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web  
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) a fork of youtube-dl (updated and promising) 
 - [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
 
 ***
 
 ### Gnu/Linux
-- Make sure you have installed `python3 >=3.6.9` 
+- Make sure you have installed `python3 >= 3.7.0` 
 - Use your package manager to install the following packages:   
    - `pip` for python3 (pip3)
    - `wxPython-Phoenix`
