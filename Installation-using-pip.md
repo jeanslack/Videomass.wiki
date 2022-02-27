@@ -1,26 +1,22 @@
-Videomass is hosted on [PyPi (Python Package Index)](https://pypi.org/project/videomass/) and has the [wheels](https://packaging.python.org/specifications/binary-distribution-format/) for all supported operating systems that have [Python](https://www.python.org/) installed and which can be them supported by the [wxPython](https://www.wxpython.org/) Phoenix toolkit. This means you can open a console (command prompt for Windows or terminal for Unix) and install, update or remove Videomass simply by typing the following commands:  
+Videomass is hosted on [PyPi (Python Package Index)](https://pypi.org/project/videomass/) and has the [wheels](https://packaging.python.org/specifications/binary-distribution-format/) for all supported operating systems on which [Python](https://www.python.org/) is installed and which can support the [wxPython](https://www.wxpython.org/) Phoenix toolkit. This means you can open a console (command prompt for Windows or terminal for Unix) and install, update or remove Videomass:  
 
-### Installing Videomass
+### Installation
 `python3 -m pip install videomass` 
 
-> <ins>**MS-Windows and Mac-OS:**</ins> when you install Videomass using [pip](https://pypi.org/project/pip/), all dependency packages will be auto-installed.   
+> **MS-Windows** and **MacOS** all dependency packages will be auto-installed.   
 >
-> <ins>**Gnu/Linux and FreeBSD:**</ins> only [PyPubSub](https://pypi.org/project/PyPubSub/), [youtube_dl](https://pypi.org/project/youtube_dl/) and [requests](https://pypi.org/project/requests/) packages will be installed, not wxPython (the reason can be found [here](https://wxpython.org/pages/downloads/)).  
-So, you should install wxPython-Phoenix manually using your official package manager or using pip to install a [specific version of wxPython](https://extras.wxpython.org/wxPython4/extras/linux/) compatible with your system.  
-
-### Updating Videomass, youtube-dl and yt-dlp
-`python3 -m pip install -U videomass youtube_dl yt_dlp`
-  
-### Run Videomass
-
-By typing the following command: `videomass`  
+> **Gnu/Linux** and **FreeBSD** require manual installation of [wxPython](https://www.wxpython.org/) (the reason can be found [here](https://wxpython.org/pages/downloads/)) using your official package manager or using pip to install a [specific version of wxPython](https://extras.wxpython.org/wxPython4/extras/linux/) compatible with your Linux distribution.   
  
-> <ins>**Gnu/Linux and FreeBSD:**</ins> a launcher should be even created in the application 
-launcher of your desktop environment.   
->
-> <ins>**MS-Windows and Mac-OS:**</ins> opening a console and just typing `videomass` command.  
+### Update
+`python3 -m pip install -U videomass`
+  
+### Run Videomass from command line
 
-Videomass can also be run in interactive mode with the Python interpreter too:      
+`videomass [-h] [-v] [-c]`   
+
+
+### Run Videomass from Python
+      
 ```Python
 $ python3
 Python 3.7.3 (default, Dec 20 2019, 18:57:59) 
@@ -30,7 +26,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> gui_app.main()
 ``` 
 
-### Uninstall Videomass
+### Uninstall
 `python3 -m pip uninstall videomass`  
     
 ***
