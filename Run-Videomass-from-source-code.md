@@ -20,10 +20,6 @@ Videomass can be run without installing it, just download latest [Source code](h
 
 Videomass can also be run in interactive mode with the Python interpreter too, always within the same unpacked directory or cloned directory:      
 ```Python
-$ python3
-Python 3.7.3 (default, Dec 20 2019, 18:57:59) 
-[GCC 8.3.0] on linux
-Type "help", "copyright", "credits" or "license" for more information.
 >>> from videomass import gui_app
 >>> gui_app.main()
 ``` 
