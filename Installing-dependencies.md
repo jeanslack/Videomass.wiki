@@ -10,8 +10,7 @@
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.    
 
 
-### Optional   
-- [youtube-dl](https://pypi.org/project/youtube_dl/) to download videos from the web  
+### Optional    
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) a fork of youtube-dl (updated and promising) 
 - [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
 
