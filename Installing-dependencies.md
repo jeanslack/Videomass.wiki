@@ -5,7 +5,7 @@
 - [PyPubSub](https://pypi.org/project/PyPubSub/) Python Publish-Subscribe Package. 
 - [requests](https://pypi.org/project/requests/) >= 2.21.0 Requests is a simple, yet elegant HTTP library.  
 - [pip](https://pypi.org/project/pip/) 
-- [ffmpeg](https://ffmpeg.org/) >= 4.3  
+- [ffmpeg](https://ffmpeg.org/) >= 5.1  
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.    
 
