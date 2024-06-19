@@ -6,35 +6,22 @@
 ***
 
 **Required dependencies for building**: 
-- Python >= 3.7.0 <4.0
+- Python >= 3.8.0
 - python3-pip
-- python3-setuptools
 - python3-all
 - debhelper
 - dh-python
 - devscripts
 - debmake
+- pybuild-plugin-pyproject
    
 ```
-$ sudo apt update && sudo apt install python3-pip python3-setuptools python3-all debhelper dh-python devscripts debmake
+~# apt update && apt install python3-pip python3-all debhelper dh-python devscripts debmake pybuild-plugin-pyproject
 ```
 ***
   
-- Download latest release (substitute `v?.?.?` with tag release)   
-    `$ git clone --depth 1 --branch v?.?.? https://github.com/jeanslack/Videomass`   
-
-- Browse into Videomass root directory   
-    `$ cd Videomass/`
-
-- Make a source distribution tarball   
-    `$ python3 setup.py sdist`        
-    `$ cd dist/`   
-
-- Use **debmake** command to create the debian packaging structure (substitute `?.?.?` with version in use)   
-     `$ debmake -a videomass-?.?.?.tar.gz -b:python3`
-    
-- Browse into videomass distribuition directory   
-     `$ cd videomass-?.?.?/`
+- Inside the repo dir build a Debian package from the upstream source:   
+    `~$ debmake --tar -b:python3`     
  
 - Edit changelog file    
     Inside `videomass-?.?.?/debian` edit the `changelog` file and replace `UNRELEASED` row with specified Debian release 
@@ -53,7 +40,7 @@ $ sudo apt update && sudo apt install python3-pip python3-setuptools python3-all
    
 - This installs it   
     `$ cd ..`   
-    `$ sudo dpkg -i python3-videomass_?.?.?-1_all.deb`     
+    `$ sudo dpkg -i videomass_?.?.?-1_all.deb`     
 
 #### Resources:
 - https://www.debian.org/doc/manuals/debmake-doc/ch04.en.html
