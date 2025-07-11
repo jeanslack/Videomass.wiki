@@ -14,11 +14,6 @@
 - [ffprobe](https://ffmpeg.org/ffprobe.html) for multimedia streams analysis - should be included with FFmpeg.   
 - [ffplay](http://ffmpeg.org/ffplay.html) for files playback - should be included with FFmpeg.    
 
-
-### Optional    
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) a fork of youtube-dl (updated and promising) 
-- [atomicparsley](http://atomicparsley.sourceforge.net/) if you want to embed thumbnail in audio file
-
 ***
 
 ### Gnu/Linux
@@ -47,7 +42,7 @@ Consider creating a [virtual environment](https://docs.python.org/3/tutorial/ven
 ### MS Windows
 * Install a compatible version of [Python3 >=3.9](https://www.python.org/downloads/windows/) for your architecture.
 * Consider creating a [virtual environment](https://docs.python.org/3/tutorial/venv.html)
-* Use pip to install required dependencies: `py -m pip install wxpython pypubsub requests yt-dlp`
+* Use pip to install required dependencies: `py -m pip install wxpython pypubsub requests`
 * Download and unzip a compatible version of [FFmpeg](https://www.ffmpeg.org/download.html) for your architecture using the statically compiled binaries and use them locally. You can link them from Videomass setup dialog on "FFmpeg" tab or during wizard setup.
 
 ***
@@ -57,4 +52,4 @@ Consider creating a [virtual environment](https://docs.python.org/3/tutorial/ven
  
 ### You may also see: 
 * [Installation using pip](https://github.com/jeanslack/Videomass/wiki/Installation-using-pip)   
-* [Run Videomass from source code](https://github.com/jeanslack/Videomass/wiki/Run-Videomass-from-source-code), you should also manually install the remaining dependencies: `python3 -m pip install yt_dlp PyPubSub requests`
+* [Run Videomass from source code](https://github.com/jeanslack/Videomass/wiki/Run-Videomass-from-source-code), you should also manually install the remaining dependencies: `python3 -m pip install PyPubSub requests`
