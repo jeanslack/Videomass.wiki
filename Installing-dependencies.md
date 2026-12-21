@@ -19,7 +19,7 @@
 - [FFcuesplitter](https://github.com/jeanslack/FFcuesplitter) >= 1.2.0
 > FFcuesplitter is a Python library for extracting and splitting audio tracks using CUE files.
 >
-> You can install it by typing `python -m pip install ffcuesplitter` or by installing the Debian file available in the [repository](https://github.com/jeanslack/FFcuesplitter/releases/tag/v1.2.0)
+> :point_right: See the [Installation](https://github.com/jeanslack/FFcuesplitter#installation) section on the FFcuesplitter page.
 
 
 ***
